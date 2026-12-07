@@ -66,4 +66,4 @@
 
 ## Автор
 
-**RETRA HACK BY KAILOT2**
+**KAILOT2**
